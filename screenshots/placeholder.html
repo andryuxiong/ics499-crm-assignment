@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Screenshot Placeholder</title>
+  <style>
+    body {
+      margin: 0;
+      width: 1000px;
+      height: 560px;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f8fafc;
+      color: #0f172a;
+      display: grid;
+      place-items: center;
+    }
+    .box {
+      width: 780px;
+      padding: 42px;
+      border: 3px solid #2563eb;
+      background: #eff6ff;
+      border-radius: 8px;
+      text-align: center;
+    }
+    h1 { margin: 0 0 18px; font-size: 38px; }
+    p { margin: 10px 0; font-size: 23px; color: #334155; }
+    .small { margin-top: 28px; font-size: 18px; color: #64748b; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1 id="title">CRM Screenshot Placeholder</h1>
+    <p>Replace this image with an actual Vtiger CRM screenshot.</p>
+    <p>Keep the same filename for final submission.</p>
+    <p class="small">ICS499 Assignment 2 and FP1</p>
+  </div>
+  <script>
+    const params = new URLSearchParams(location.search);
+    document.getElementById("title").textContent = params.get("title") || "CRM Screenshot Placeholder";
+  </script>
+</body>
+</html>

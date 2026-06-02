@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>CRM Architecture</title>
+  <style>
+    body {
+      margin: 0;
+      width: 1200px;
+      height: 760px;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f8fafc;
+      color: #0f172a;
+    }
+    .wrap { padding: 44px 58px; }
+    h1 { margin: 0 0 30px; font-size: 40px; }
+    .row {
+      width: 820px;
+      margin: 0 auto;
+      padding: 22px 32px;
+      background: #eff6ff;
+      border: 3px solid #2563eb;
+      border-radius: 8px;
+      text-align: center;
+      font-size: 27px;
+      font-weight: 700;
+    }
+    .arrow {
+      width: 4px;
+      height: 42px;
+      margin: 8px auto;
+      background: #2563eb;
+      position: relative;
+    }
+    .arrow::after {
+      content: "";
+      position: absolute;
+      left: -8px;
+      bottom: -1px;
+      width: 18px;
+      height: 18px;
+      border-right: 4px solid #2563eb;
+      border-bottom: 4px solid #2563eb;
+      transform: rotate(45deg);
+    }
+    .note {
+      margin-top: 28px;
+      font-size: 20px;
+      color: #475569;
+      text-align: center;
+    }
+    footer {
+      position: absolute;
+      left: 58px;
+      bottom: 36px;
+      color: #64748b;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>CRM System Architecture</h1>
+    <div class="row">Browser</div>
+    <div class="arrow"></div>
+    <div class="row">HTML / CSS / JavaScript / jQuery / Bootstrap</div>
+    <div class="arrow"></div>
+    <div class="row">PHP Application Layer</div>
+    <div class="arrow"></div>
+    <div class="row">MySQL Database</div>
+    <div class="note">Optional libraries: DataTables, Chart.js, PHPMailer, Composer</div>
+  </div>
+  <footer>ICS499 Assignment 2 and FP1 - CRM architecture proposal</footer>
+</body>
+</html>
